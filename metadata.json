@@ -1,0 +1,5 @@
+{
+  "name": "CensorGuard Pro",
+  "description": "An advanced tool to analyze and censor inappropriate language in text files, offering extensive customization for censorship type, style, and post-processing analysis.",
+  "requestFramePermissions": []
+}
